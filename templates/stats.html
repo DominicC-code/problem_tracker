@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+
+{% block content %}
+<p class="stats">Your problems that you didn't know how to do: {{ not_know }}</p>
+<p class="stats">Your problems that you rushed on: {{ rushed }}</p>
+<p class="stats">Your problems that you misread: {{ misread }}</p>
+<p class="stats">Your total minutes spent: {{ total_min }}</p>
+{% endblock %}

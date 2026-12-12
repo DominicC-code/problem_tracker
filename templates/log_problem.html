@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<form method="POST">
+
+    <label for="problem">Problem Name:</label>
+    <input type="text" id="problem" name="problem" placeholder="Solving my USACO problem" minlength="1" maxlength="100" required>
+
+    <label for="topic">Topic:</label>
+    <input type="text" id="topic" name="topic" placeholder="USACO" required>
+
+    <label for="min_spent">Minutes Spent:</label>
+    <input type="number" id="min_spent" name="min_spent" placeholder="30" required>
+
+    <label for="reason_missed">Reason Missed:</label>
+    <select id="reason_missed" name="reason_missed" required>
+        <option value="" disabled selected>Select a reason</option>
+        <option value="not_know">I didn't know how to do it</option>
+        <option value="rushed">I rushed</option>
+        <option value="misread">I misread</option>
+    </select>
+    <button type="submit">Submit</button>
+
+</form>
+{% endblock %}
